@@ -3,7 +3,7 @@
 Kho nguồn APT chính thức dành cho **Sileo**, **Zebra** (Rootless `iphoneos-arm64`), tổng hợp các tweak của **Hoangnguyen**:
 
 - **DuoDock (`v2.0.1`)** — Thanh Dock dọc viên thuốc, Solo Carousel Hub, Liquid Glass & Spotlight (tối ưu iPadOS 18.6.2 / iPad Gen 9 xoay Dọc & Ngang + iOS 15–18).
-- **CompactStatusBar (`v1.5.0`)** — Cụm trạng thái 3-trong-1 (Pin, Sóng, Wi-Fi), hỗ trợ `STUIStatusBar` iPadOS 18.6.2 & lưu tọa độ Dọc/Ngang trên iPad Gen 9.
+- **CompactStatusBar (`v1.5.1`)** — Cụm trạng thái 3-trong-1 (Pin, Sóng, Wi-Fi), Universal `arm64 + arm64e`, hỗ trợ `STUIStatusBar` iPadOS 18.6.2 & lưu tọa độ Dọc/Ngang trên iPad Gen 9.
 
 ---
 
