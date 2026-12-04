@@ -10,7 +10,7 @@
       "views": [
         {
           "class": "DepictionSubheaderView",
-          "title": "DuoDock v2.0.0 — Solo & iPadOS 18.6.2",
+          "title": "DuoDock v2.0.1 — Solo & iPadOS 18.6.2",
           "useBoldText": true,
           "useBottomMargin": false
         },
@@ -43,7 +43,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản",
-          "text": "2.0.0"
+          "text": "2.0.1"
         },
         {
           "class": "DepictionTableTextView",
@@ -66,6 +66,15 @@
       "tabname": "Thay đổi",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v2.0.1 — Bugfix iPadOS 18.6.2",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Khóa bố cục icon dọc khi đóng app hoặc đảo cạnh (`SBIconListView`).\n- Khóa thanh Dock dọc khi xoay ngang iPad Gen 9 (`SBFloatingDockView setFrame:`).\n- Tự ẩn hoàn toàn Dock trong Settings / App; ẩn Carousel & Search trong App Library và Today View.\n- Đẩy lưới icon/widget Màn hình chính xuống qua `SBHDefaultIconListLayoutProvider`."
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "v2.0.0 — iPadOS 18.6.2 & Solo Edition",
