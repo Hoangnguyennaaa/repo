@@ -1,0 +1,90 @@
+{
+  "minVersion": "0.4",
+  "headerImage": "https://hoangnguyennaaa.github.io/repo/assets/screenshots/duodock_1.png",
+  "tintColor": "#3B82F6",
+  "class": "DepictionTabView",
+  "tabs": [
+    {
+      "tabname": "Chi tiết",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "DuoDock v2.0.0 — Solo & iPadOS 18.6.2",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Biến đổi thanh Dock thành **thanh Dock dọc dạng viên thuốc** bám cạnh Trái/Phải màn hình, đi kèm **Solo Carousel Hub**, hiệu ứng **Liquid Glass** và **nút tìm kiếm Spotlight thông minh**.\n\n- **Tương thích iPadOS 18.6.2 & iPad Gen 9 (10.2\")**: Hỗ trợ trực tiếp `SBFloatingDockView`, tối ưu xoay **Dọc (810×1080)** và **Ngang (1080×810)**.\n- **Lấy cảm hứng từ tweak Solo**: Thanh Carousel 3 trang trên đỉnh (Đồng hồ & Pin, Trình phát nhạc MediaRemote, Phím tắt nhanh) + nền kính lỏng Liquid Glass.\n- **Hỗ trợ 2–10 icon trên Dock**, ẩn/hiện Recent Apps, vuốt mở Dock dọc trong ứng dụng."
+        },
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 12,
+          "itemSize": "{160, 284}",
+          "screenshots": [
+            {
+              "accessibilityText": "Dock dọc & nút tìm kiếm",
+              "url": "https://hoangnguyennaaa.github.io/repo/assets/screenshots/duodock_1.png"
+            },
+            {
+              "accessibilityText": "Chi tiết Dock & nút Spotlight",
+              "url": "https://hoangnguyennaaa.github.io/repo/assets/screenshots/duodock_2.png"
+            },
+            {
+              "accessibilityText": "Giao diện cài đặt",
+              "url": "https://hoangnguyennaaa.github.io/repo/assets/screenshots/duodock_3.png"
+            }
+          ]
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Phiên bản",
+          "text": "2.0.0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Hệ điều hành",
+          "text": "iOS / iPadOS 15.0 – 18.6.2 (Rootless)"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Tác giả",
+          "text": "Hoangnguyen"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Mã nguồn GitHub",
+          "action": "https://github.com/Hoangnguyennaaa/DuoDock"
+        }
+      ]
+    },
+    {
+      "tabname": "Thay đổi",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v2.0.0 — iPadOS 18.6.2 & Solo Edition",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Hỗ trợ `SBFloatingDockView` & `SBFloatingDockViewController` trên iPadOS 18.6.2.\n- Tối ưu riêng kích thước & lề icon cho **iPad Gen 9** khi xoay Dọc và Ngang.\n- Thêm **Solo Carousel Hub** (Đồng hồ/Pin, MediaRemote, Phím tắt) và phong cách **Liquid Glass**.\n- Biên dịch Universal `arm64` + `arm64e`."
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v1.0.5 — Initial Public Release",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Phát hành công khai cho iOS 15 - 16 Rootless (iPhone 7 Plus / A10).\n- Sửa lỗi nhân đôi nút tìm kiếm, đồng bộ nền nút tìm kiếm và tùy chỉnh màu icon."
+        }
+      ]
+    }
+  ]
+}

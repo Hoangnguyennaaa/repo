@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hoangnguyen Repo — Kho nguồn Jailbreak Rootless</title>
+  <link rel="icon" type="image/png" href="CydiaIcon.png" />
+  <style>
+    :root {
+      --bg: #0b1120;
+      --card: rgba(30, 41, 59, 0.72);
+      --border: rgba(255, 255, 255, 0.14);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --blue: #3b82f6;
+      --green: #10b981;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top right, #1e3a8a 0%, #0b1120 48%, #070b14 100%);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 28px 16px 48px;
+      line-height: 1.55;
+    }
+    .container { max-width: 820px; margin: 0 auto; }
+    .hero {
+      background: var(--card);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--border);
+      border-radius: 26px;
+      padding: 28px 24px;
+      text-align: center;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+      margin-bottom: 22px;
+    }
+    .hero img { width: 84px; height: 84px; border-radius: 20px; box-shadow: 0 10px 24px rgba(0,0,0,0.4); }
+    .hero h1 { margin: 14px 0 6px; font-size: 28px; }
+    .hero p { margin: 0 auto 18px; max-width: 560px; color: var(--muted); font-size: 15px; }
+    .url-box {
+      display: inline-block;
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 8px 14px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13.5px;
+      color: #93c5fd;
+      margin-bottom: 18px;
+      word-break: break-all;
+    }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border-radius: 14px;
+      font-weight: 600;
+      font-size: 14.5px;
+      text-decoration: none;
+      color: #fff;
+      cursor: pointer;
+      border: 1px solid rgba(255,255,255,0.18);
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:active { transform: scale(0.96); }
+    .btn-sileo { background: linear-gradient(135deg, #2563eb, #38bdf8); }
+    .btn-zebra { background: linear-gradient(135deg, #334155, #475569); }
+    .btn-copy { background: rgba(255,255,255,0.08); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; margin-bottom: 20px; }
+    .pkg-card {
+      background: var(--card);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .pkg-head { display: flex; align-items: center; gap: 14px; }
+    .pkg-head img { width: 58px; height: 58px; border-radius: 14px; }
+    .pkg-title { margin: 0; font-size: 19px; }
+    .pkg-meta { font-size: 12.5px; color: var(--muted); }
+    .badge {
+      display: inline-block;
+      background: rgba(59, 130, 246, 0.2);
+      color: #93c5fd;
+      border: 1px solid rgba(59, 130, 246, 0.35);
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 600;
+    }
+    .badge-green { background: rgba(16, 185, 129, 0.18); color: #6ee7b7; border-color: rgba(16, 185, 129, 0.35); }
+    .pkg-desc { margin: 0; font-size: 14px; color: #cbd5e1; }
+    .pkg-links { margin-top: auto; display: flex; gap: 10px; font-size: 13.5px; }
+    .pkg-links a { color: #60a5fa; text-decoration: none; font-weight: 600; }
+    .notice, .donate {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 18px 20px;
+      margin-bottom: 16px;
+      font-size: 13.5px;
+      color: #cbd5e1;
+    }
+    .notice strong { color: #fbbf24; }
+    .donate { text-align: center; }
+    .donate img { width: 200px; border-radius: 14px; margin: 10px 0; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="hero">
+      <img src="CydiaIcon.png" alt="Hoangnguyen Repo Icon" />
+      <h1>Hoangnguyen Repo</h1>
+      <p>Kho nguồn APT Rootless chính thức dành cho Sileo &amp; Zebra — chứa các tweak tối ưu cho <strong>iOS 15 – 18</strong> &amp; <strong>iPadOS 18.6.2 (iPad Gen 9)</strong>.</p>
+      <div class="url-box" id="repoUrl">https://hoangnguyennaaa.github.io/repo</div>
+      <div class="actions">
+        <a class="btn btn-sileo" href="sileo://source/https://hoangnguyennaaa.github.io/repo">Thêm vào Sileo</a>
+        <a class="btn btn-zebra" href="zbra://sources/add/https://hoangnguyennaaa.github.io/repo">Thêm vào Zebra</a>
+        <button class="btn btn-copy" onclick="copyRepoUrl(this)">Sao chép URL</button>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="pkg-card">
+        <div class="pkg-head">
+          <img src="assets/icons/duodock.png" alt="DuoDock" />
+          <div>
+            <h2 class="pkg-title">DuoDock <span class="badge">v2.0.0</span></h2>
+            <div class="pkg-meta">Rootless • iOS 15 – iPadOS 18.6.2 (arm64/arm64e)</div>
+          </div>
+        </div>
+        <p class="pkg-desc">Thanh Dock dọc dạng viên thuốc bám cạnh màn hình, <strong>Solo Carousel Hub</strong> 3 trang, hiệu ứng <strong>Liquid Glass</strong> và nút Spotlight thông minh — tối ưu riêng cho <strong>iPad Gen 9 xoay Dọc &amp; Ngang</strong>.</p>
+        <div class="pkg-links">
+          <a href="depictions/com.hoangnguyen.duodock/index.html">Chi tiết</a>
+          <a href="debs/com.hoangnguyen.duodock_2.0.0_iphoneos-arm64.deb">Tải .deb</a>
+          <a href="https://github.com/Hoangnguyennaaa/DuoDock">GitHub</a>
+        </div>
+      </div>
+
+      <div class="pkg-card">
+        <div class="pkg-head">
+          <img src="assets/icons/compactstatusbar.png" alt="CompactStatusBar" />
+          <div>
+            <h2 class="pkg-title">CompactStatusBar <span class="badge badge-green">v1.5.0</span></h2>
+            <div class="pkg-meta">Rootless • iOS 15 – iPadOS 18.6.2 (arm64/arm64e)</div>
+          </div>
+        </div>
+        <p class="pkg-desc">Gom gọn <strong>Pin, Sóng di động &amp; Wi-Fi</strong> vào 1 biểu tượng tròn 3-trong-1. Hỗ trợ <code>STUIStatusBar</code> trên <strong>iPadOS 18.6.2</strong>, lưu tọa độ riêng khi xoay Dọc/Ngang và đồng bộ Control Center.</p>
+        <div class="pkg-links">
+          <a href="depictions/com.hoangnguyen.compactstatusbartweak/index.html">Chi tiết</a>
+          <a href="debs/com.hoangnguyen.compactstatusbartweak_1.5.0_iphoneos-arm64.deb">Tải .deb</a>
+          <a href="https://github.com/Hoangnguyennaaa/CompactStatusBar">GitHub</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="notice">
+      <strong>Lưu ý &amp; Miễn trừ trách nhiệm:</strong> Các tweak đang trong quá trình phát triển và can thiệp SpringBoard. Người dùng tự chịu trách nhiệm với thiết bị khi cài đặt và sử dụng.
+    </div>
+
+    <div class="donate">
+      <div><strong>Ủng hộ tác giả (Donate)</strong></div>
+      <img src="assets/qr_donate.png" alt="VietQR / MoMo" />
+      <div><code>NGUYEN THE HOANG</code> • MoMo / VietQR</div>
+    </div>
+  </div>
+
+  <script>
+    function copyRepoUrl(btn) {
+      const url = document.getElementById('repoUrl').textContent.trim();
+      navigator.clipboard.writeText(url).then(() => {
+        const old = btn.textContent;
+        btn.textContent = 'Đã sao chép!';
+        setTimeout(() => btn.textContent = old, 1800);
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+{
+  "minVersion": "0.4",
+  "headerImage": "https://hoangnguyennaaa.github.io/repo/assets/screenshots/csb_1.png",
+  "tintColor": "#10B981",
+  "class": "DepictionTabView",
+  "tabs": [
+    {
+      "tabname": "Chi tiết",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "CompactStatusBar v1.5.0 — 3-trong-1",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Gom gọn **Pin**, **Sóng di động** và **Wi-Fi / 4G / 5G** vào một biểu tượng tròn 3-trong-1 siêu tinh gọn trên thanh trạng thái.\n\n- **Hỗ trợ iPadOS 18.6.2 (`STUIStatusBar`) & iPad Gen 9**: Lưu riêng vị trí và kích thước khi xoay **Dọc (810×1080)** và **Ngang (1080×810)**.\n- **Tối ưu iPad Wi-Fi Only**: Tự hiển thị cường độ sóng Wi-Fi ở 4 chấm đáy, không báo lỗi No SIM.\n- **Đồng bộ Control Center & Cử chỉ chạm**: Chạm 1 lần đổi % Pin/% RAM, chạm 2 lần mở HUD thông số, nhấn giữ 0.5s để kéo thả."
+        },
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 12,
+          "itemSize": "{180, 260}",
+          "screenshots": [
+            {
+              "accessibilityText": "Giao diện cài đặt CompactStatusBar",
+              "url": "https://hoangnguyennaaa.github.io/repo/assets/screenshots/csb_1.png"
+            },
+            {
+              "accessibilityText": "Hiển thị trong Control Center",
+              "url": "https://hoangnguyennaaa.github.io/repo/assets/screenshots/csb_2.png"
+            }
+          ]
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Phiên bản",
+          "text": "1.5.0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Hệ điều hành",
+          "text": "iOS / iPadOS 15.0 – 18.6.2 (Rootless)"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Tác giả",
+          "text": "Hoangnguyen"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Mã nguồn GitHub",
+          "action": "https://github.com/Hoangnguyennaaa/CompactStatusBar"
+        }
+      ]
+    },
+    {
+      "tabname": "Thay đổi",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v1.5.0 — iPadOS 18.6.2 & iPad Gen 9",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Hỗ trợ `STUIStatusBar` (`SystemStatusUI.framework`) trên iPadOS 18.6.2.\n- Tự lưu độc lập tọa độ Dọc/Ngang trên iPad Gen 9 và hỗ trợ Split View.\n- Hỗ trợ cụm neo Solo/Duo, Capsule mở rộng sang trái và Adaptive Glass."
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v1.4.8",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Tinh chỉnh vòng cung pin 3-trong-1, Top Crown framing và đồng bộ Control Center."
+        }
+      ]
+    }
+  ]
+}
