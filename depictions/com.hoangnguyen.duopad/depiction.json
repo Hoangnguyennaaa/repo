@@ -10,7 +10,7 @@
       "views": [
         {
           "class": "DepictionSubheaderView",
-          "title": "DuoPad v1.0.0 — iPad Gen 9 / iPadOS 18.6.2",
+          "title": "DuoPad v1.0.1 — iPad Gen 9 / iPadOS 18.6.2",
           "useBoldText": true,
           "useBottomMargin": false
         },
@@ -39,7 +39,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản",
-          "text": "1.0.0"
+          "text": "1.0.1"
         },
         {
           "class": "DepictionTableTextView",
@@ -67,6 +67,15 @@
       "tabname": "Thay đổi",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v1.0.1 — Sửa triệt để lỗi treo Respring / Watchdog",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Chặn vòng lặp `layoutSubviews` giữa `STUIStatusBar`, `SBFloatingDockView`/`SBDockView`, `SBIconListView` và `DuoGlassView` (thêm re-entrancy guard & kiểm tra ngưỡng lệch).\n- Trì hoãn tạo `UIWindow` trạng thái sau khi SpringBoard khởi động xong (`scheduleDeferredInstall`) và bỏ `RadiosPreferences` đồng bộ lúc boot.\n- Gỡ bỏ hook toàn cục `SBIconListGridLayoutConfiguration`/`SBHIconModel` và không sửa `widget.bounds` trong `layoutSubviews`, tương thích hoàn toàn iPadOS 18.6.2."
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "v1.0.0 — Phát hành đầu tiên",
