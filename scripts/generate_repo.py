@@ -25,6 +25,12 @@ PACKAGE_META = {
         "Depiction": f"{REPO_BASE_URL}/depictions/com.hoangnguyen.compactstatusbartweak/index.html",
         "Tag": "compatible_min::ios15.0, compatible_max::ios18.6.2, role::tweaks",
     },
+    "com.hoangnguyen.duopad": {
+        "Icon": f"{REPO_BASE_URL}/assets/icons/duopad.png",
+        "SileoDepiction": f"{REPO_BASE_URL}/depictions/com.hoangnguyen.duopad/depiction.json",
+        "Depiction": f"{REPO_BASE_URL}/depictions/com.hoangnguyen.duopad/index.html",
+        "Tag": "compatible_min::ios16.0, compatible_max::ios18.6.2, role::tweaks",
+    },
 }
 
 
@@ -126,7 +132,7 @@ def main():
         f"Date: {formatdate(usegmt=True)}",
         "Architectures: iphoneos-arm64",
         "Components: main",
-        "Description: Kho nguon Jailbreak Rootless cua Hoangnguyen (DuoDock & CompactStatusBar - iOS 15-18 & iPadOS 18.6.2)",
+        "Description: Kho nguon Jailbreak Rootless cua Hoangnguyen (DuoPad, DuoDock & CompactStatusBar - iOS 15-18 & iPadOS 18.6.2)",
     ]
 
     for label, algo in [

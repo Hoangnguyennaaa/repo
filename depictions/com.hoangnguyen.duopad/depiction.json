@@ -1,0 +1,82 @@
+{
+  "minVersion": "0.4",
+  "headerImage": "https://hoangnguyennaaa.github.io/repo/assets/screenshots/duopad_1.jpg",
+  "tintColor": "#6366F1",
+  "class": "DepictionTabView",
+  "tabs": [
+    {
+      "tabname": "Chi tiết",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "DuoPad v1.0.0 — iPad Gen 9 / iPadOS 18.6.2",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Mang trọn vẹn trải nghiệm **iPhone Duo** lên **iPad Gen 9 (10.2\" 4:3)** chạy **iPadOS 18.6.2 (Rootless)**:\n\n- **Cụm Đồng hồ & Vòng tròn Pin/Mạng DuoBar (`DuoCornerStatusView`)**: Ẩn cụm trạng thái mặc định và đặt đồng hồ số SF Pro Rounded + vòng tròn kính mờ Pin/Mạng (`NWPathMonitor`) ở góc trên bên phải. Chạm vào vòng tròn mở thẻ kính mờ chi tiết (% pin, Wi-Fi, công tắc Low Power Mode, Respring). Tự thu nhỏ tránh nút `...` đa nhiệm khi vào app.\n- **Thanh Dock dọc Liquid Glass & Nút Spotlight rời**: Biến đổi Dock thành con nhộng dọc `68pt` kính mờ viền phản sáng `CAGradientLayer` `1pt` (4–5 icon) kèm nút Spotlight tròn `46pt` tách rời bên dưới.\n- **Bố cục màn hình chính thẳng cột (3:4 & 4:3)**: Chế độ Dọc 6 cột (2 Widget + cụm 2x2 icon thẳng cột 5–6); chế độ Ngang Dual-Page Split chia đôi 2 nửa cách rãnh `32pt` (nửa trái 2 Widget + lưới 4x4, nửa phải lưới 4x5)."
+        },
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 12,
+          "itemSize": "{220, 165}",
+          "screenshots": [
+            {
+              "accessibilityText": "DuoPad Landscape Dual-Page Split",
+              "url": "https://hoangnguyennaaa.github.io/repo/assets/screenshots/duopad_1.jpg"
+            },
+            {
+              "accessibilityText": "DuoPad Portrait 6-Column Aligned",
+              "url": "https://hoangnguyennaaa.github.io/repo/assets/screenshots/duopad_2.jpg"
+            }
+          ]
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Phiên bản",
+          "text": "1.0.0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Hệ điều hành",
+          "text": "iPadOS 16.0 – 18.6.2 (Rootless)"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Kiến trúc",
+          "text": "iphoneos-arm64 (arm64 + arm64e)"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Tác giả",
+          "text": "Hoangnguyen"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Mã nguồn GitHub",
+          "action": "https://github.com/Hoangnguyennaaa/SystemOptimizer/tree/main/DuoPad"
+        }
+      ]
+    },
+    {
+      "tabname": "Thay đổi",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v1.0.0 — Phát hành đầu tiên",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Ra mắt **DuoPad** tối ưu riêng cho **iPad Gen 9** chạy **iPadOS 18.6.2 Rootless**.\n- Cụm đồng hồ + vòng tròn Pin/Mạng `NWPathMonitor` kiểu `34306/DuoBar` kèm popover Low Power Mode & Respring.\n- Dock dọc Liquid Glass (`68pt`), nút Spotlight tròn rời (`46pt`), lưới Portrait 6 cột và Landscape Dual-Page Split.\n- Tương thích chế độ Large Icons, Atria, Cylinder Reborn."
+        }
+      ]
+    }
+  ]
+}
